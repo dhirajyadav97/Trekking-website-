@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trekking Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') no-repeat center/cover;
+      height: 300px;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+    }
+    .content {
+      padding: 20px;
+      text-align: center;
+    }
+    .card {
+      display: inline-block;
+      width: 250px;
+      margin: 10px;
+      padding: 15px;
+      box-shadow: 0 0 10px gray;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Trekking World</h1>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Places</a>
+  <a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+  Explore Nature 🌄
+</div>
+
+<div class="content">
+  <h2>Popular Treks</h2>
+
+  <div class="card">
+    <h3>Manali Trek</h3>
+    <p>Beautiful mountain views</p>
+  </div>
+
+  <div class="card">
+    <h3>Kedarnath Trek</h3>
+    <p>Spiritual + Adventure</p>
+  </div>
+
+  <div class="card">
+    <h3>Leh Ladakh</h3>
+    <p>High altitude experience</p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Trekking Website</p>
+</footer>
+
+</body>
+</html>
